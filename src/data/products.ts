@@ -1,0 +1,68 @@
+import { Product } from '../types';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Wireless Headphones',
+    price: 99.99,
+    description: 'High-quality wireless headphones with noise cancellation and 30-hour battery life.',
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop',
+    category: 'Electronics',
+  },
+  {
+    id: '2',
+    name: 'Smart Watch',
+    price: 249.99,
+    description: 'Feature-rich smartwatch with fitness tracking, heart rate monitor, and GPS.',
+    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop',
+    category: 'Electronics',
+  },
+  {
+    id: '3',
+    name: 'Laptop Backpack',
+    price: 49.99,
+    description: 'Durable laptop backpack with multiple compartments and water-resistant material.',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop',
+    category: 'Accessories',
+  },
+  {
+    id: '4',
+    name: 'Wireless Mouse',
+    price: 29.99,
+    description: 'Ergonomic wireless mouse with precision tracking and long battery life.',
+    image: 'https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop',
+    category: 'Electronics',
+  },
+  {
+    id: '5',
+    name: 'Desk Lamp',
+    price: 39.99,
+    description: 'Adjustable LED desk lamp with multiple brightness levels and USB charging port.',
+    image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=400&fit=crop',
+    category: 'Home',
+  },
+  {
+    id: '6',
+    name: 'Water Bottle',
+    price: 19.99,
+    description: 'Insulated stainless steel water bottle that keeps drinks cold for 24 hours.',
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop',
+    category: 'Accessories',
+  },
+  {
+    id: '7',
+    name: 'Bluetooth Speaker',
+    price: 79.99,
+    description: 'Portable Bluetooth speaker with 360-degree sound and waterproof design.',
+    image: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop',
+    category: 'Electronics',
+  },
+  {
+    id: '8',
+    name: 'Yoga Mat',
+    price: 34.99,
+    description: 'Premium non-slip yoga mat with extra cushioning and carrying strap.',
+    image: 'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=400&fit=crop',
+    category: 'Sports',
+  },
+];
